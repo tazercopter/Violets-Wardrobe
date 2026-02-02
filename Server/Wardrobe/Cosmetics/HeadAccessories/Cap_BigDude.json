@@ -1,0 +1,18 @@
+{
+  "Properties": {
+    "Translation": {
+      "Name": "server.violet.wardrobe.cosmetics.HeadAccessory_Cap_BigDude.name"
+    },
+    "Icon": "Icons/Wardrobe/Cosmetics/HeadAccessories/Cap_BigDude.png"
+  },
+  "CosmeticSlot": "HeadAccessory",
+  "OverlapCosmeticSlots": [
+    "Haircut"
+  ],
+  "Appearance": {
+    "Model": "Characters/Wardrobe/Cosmetics/HeadAccessories/Cap.blockymodel",
+    "TextureConfig": {
+      "Texture": "Characters/Wardrobe/Cosmetics/HeadAccessories/Cap_BigDude.png"
+    }
+  }
+}

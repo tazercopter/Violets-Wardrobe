@@ -1,0 +1,20 @@
+{
+  "Group": "Violet",
+  "Name": "Violet's Wardrobe",
+  "Version": "2.0",
+  "Description": "Adds new clothing items!",
+  "Authors": [
+    {
+      "Name": "Violet",
+      "Email": "",
+      "Url": "https://vippori.com"
+    }
+  ],
+  "Website": "website",
+  "ServerVersion": "*",
+  "Dependencies": {
+    "Hardaway:Wardrobe": "*"
+  },
+  "OptionalDependencies": {},
+  "DisabledByDefault": false
+}

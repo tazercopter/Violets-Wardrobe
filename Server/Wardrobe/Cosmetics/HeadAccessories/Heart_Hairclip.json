@@ -1,0 +1,15 @@
+{
+  "Properties": {
+    "Translation": {
+      "Name": "server.violet.wardrobe.cosmetics.HeadAccessory_Heart_Hairclip.name"
+    },
+    "Icon": "Icons/Wardrobe/Cosmetics/HeadAccessories/Heart_Hairclip.png"
+  },
+  "CosmeticSlot": "HeadAccessory",
+  "Appearance": {
+    "Model": "Characters/Wardrobe/Cosmetics/HeadAccessories/Heart_Hairclip.blockymodel",
+    "TextureConfig": {
+      "Texture": "Characters/Wardrobe/Cosmetics/HeadAccessories/Heart_Hairclip.png"
+    }
+  }
+}

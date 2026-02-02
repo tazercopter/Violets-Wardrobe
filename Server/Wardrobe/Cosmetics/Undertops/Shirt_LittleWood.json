@@ -1,0 +1,15 @@
+{
+  "Properties": {
+    "Translation": {
+      "Name": "server.violet.wardrobe.cosmetics.Undertop_Shirt_LittleWood.name"
+    },
+    "Icon": "Icons/Wardrobe/Cosmetics/Undertops/Shirt_LittleWood.png"
+  },
+  "CosmeticSlot": "Undertop",
+  "Appearance": {
+    "Model": "Characters/Wardrobe/Cosmetics/Undertops/Shirt.blockymodel",
+    "TextureConfig": {
+      "Texture": "Characters/Wardrobe/Cosmetics/Undertops/Shirt_LittleWood.png"
+    }
+  }
+}

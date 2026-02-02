@@ -1,0 +1,16 @@
+{
+  "Type": "PlayerModel",
+  "Appearance": {
+    "Model": "YourModel",
+    "TextureConfig": {
+      "Texture": "YourModelTexture"
+    }
+  },
+  "CosmeticSlot": "BodyCharacteristic",
+  "Properties": {
+    "Translation": {
+      "Name": "ModelName"
+    },
+    "Icon": "ModelIcon"
+  }
+}

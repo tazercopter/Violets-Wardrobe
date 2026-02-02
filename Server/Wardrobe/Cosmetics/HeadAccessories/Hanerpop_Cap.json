@@ -1,0 +1,18 @@
+{
+  "Properties": {
+    "Translation": {
+      "Name": "server.violet.wardrobe.cosmetics.HeadAccessory_Hanerpop_Cap.name"
+    },
+    "Icon": "Icons/Wardrobe/Cosmetics/HeadAccessories/Hanerpop_Cap.png"
+  },
+  "CosmeticSlot": "HeadAccessory",
+  "OverlapCosmeticSlots": [
+    "Haircut"
+  ],
+  "Appearance": {
+    "Model": "Characters/Wardrobe/Cosmetics/HeadAccessories/Hanerpop_Cap.blockymodel",
+    "TextureConfig": {
+      "Texture": "Characters/Wardrobe/Cosmetics/HeadAccessories/Hanerpop_Cap.png"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "Properties": {
+    "Translation": {
+      "Name": "server.violet.wardrobe.cosmetics.HeadAccessory_Cactee_Beanie.name"
+    },
+    "Icon": "Icons/Wardrobe/Cosmetics/HeadAccessories/Cactee_Beanie.png"
+  },
+  "CosmeticSlot": "HeadAccessory",
+  "OverlapCosmeticSlots": [
+    "Haircut"
+  ],
+  "Appearance": {
+    "Model": "Characters/Wardrobe/Cosmetics/HeadAccessories/Cactee_Beanie.blockymodel",
+    "TextureConfig": {
+      "Texture": "Characters/Wardrobe/Cosmetics/HeadAccessories/Cactee_Beanie.png"
+    }
+  }
+}
